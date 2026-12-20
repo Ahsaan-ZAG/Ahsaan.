@@ -1,0 +1,70 @@
+:root {
+  /* Brand palette */
+  --bg: #080d09;
+  --bg-deep: #050805;
+  --bg-secondary: #101912;
+  --surface: #121e15;
+  --card: #111b13;
+  --accent: #c7f36a;
+  --accent-2: #a5d95b;
+  --text: #f1f3ed;
+  --text-secondary: #a2aaa0;
+  --border: #29362b;
+  --border-strong: #394b3b;
+
+  /* Typography */
+  --font-sans: 'Manrope', 'Inter Tight', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-hero: clamp(2.75rem, 7.5vw, 7rem);
+  --font-section: clamp(2.125rem, 5vw, 4.75rem);
+  --font-card-title: clamp(1.25rem, 2vw, 1.75rem);
+  --font-body: clamp(1rem, 1.15vw, 1.1875rem);
+  --font-small: clamp(0.8125rem, 0.9vw, 0.9375rem);
+
+  /* Layout */
+  --container-max: 1440px;
+  --page-gutter: clamp(1rem, 4.5vw, 5rem);
+  --section-space: clamp(4rem, 7.5vw, 8.5rem);
+  --grid-gap: clamp(1rem, 2vw, 2rem);
+  --card-padding: clamp(1.25rem, 2.5vw, 2.5rem);
+  --header-height: 80px;
+  --radius-card: 24px;
+  --radius-button: 999px;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-30: 120px;
+  --space-36: 144px;
+
+  /* Z-index architecture */
+  --z-background: 0;
+  --z-scene: 1;
+  --z-content: 2;
+  --z-decoration: 3;
+  --z-header: 50;
+  --z-mobile-menu: 60;
+  --z-dialog: 80;
+  --z-toast: 90;
+  --z-cursor: 100;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 68px;
+    --section-space: clamp(3.5rem, 14vw, 5rem);
+    --radius-card: 20px;
+  }
+}

@@ -1,0 +1,57 @@
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero-title {
+  font-size: var(--font-hero);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+}
+
+.section-title {
+  font-size: var(--font-section);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.card-title {
+  font-size: var(--font-card-title);
+  line-height: 1.2;
+}
+
+.accent-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+  /* Reserve room so italic glyphs/descenders are never clipped */
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+
+.eyebrow {
+  font-size: var(--font-small);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.lead {
+  font-size: var(--font-body);
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 62ch;
+}
+
+.small-text {
+  font-size: var(--font-small);
+  color: var(--text-secondary);
+}
